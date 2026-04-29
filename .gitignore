@@ -1,0 +1,4 @@
+.DS_Store
+DelayPlugin/Builds/
+DelayPlugin/JuceLibraryCode/
+*.zip
